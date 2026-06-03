@@ -1,0 +1,27 @@
+{
+  "total_prescribers": 442864,
+  "total_opioid_claims": 58868378,
+  "total_opioid_cost": 2167806518.89,
+  "total_beneficiaries": 18784633,
+  "zip_codes": 16952,
+  "specialties": 129,
+  "states": 56,
+  "index_entries": 442864,
+  "data_year": "2024",
+  "source": "CMS Medicare Part D Prescribers by Provider",
+  "geo_source": "CMS Medicare Part D Opioid Prescribing Rates by Geography (2023)",
+  "rate_percentiles": {
+    "p25": 2.27,
+    "p50": 5.88,
+    "p75": 17.33,
+    "p90": 36.45,
+    "p95": 49.55,
+    "p99": 70.56
+  },
+  "build_filters": {
+    "min_opioid_claims": 11,
+    "min_total_claims": 50,
+    "us_only": true,
+    "individuals_only": true
+  }
+}
